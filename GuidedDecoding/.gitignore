@@ -1,0 +1,6 @@
+*.pyc
+*.zip
+results/
+saved_checkpoints/
+GuidedDecoding/results/
+GuidedDecoding/saved_checkpoints/

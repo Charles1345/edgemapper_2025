@@ -1,0 +1,4 @@
+__pycache__/
+checkpoints/
+results/
+net_config.yaml
